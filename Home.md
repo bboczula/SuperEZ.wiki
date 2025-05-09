@@ -1,13 +1,10 @@
 # Previous Releases
 ## Release 1.2
-# SuperEZ 1.2
- A super-easy DirectX12 game engine.
-
-## Demo
+### Demo
 
 https://github.com/user-attachments/assets/3d5a925d-879f-41e0-9e4b-0d4df87d5d1c
 
-## Release Notes
+### Release Notes
 - Camera Handling
   - Introduced new classes for camera management and camera controllers.
   - Implemented a system to pass camera data efficiently to shaders.
