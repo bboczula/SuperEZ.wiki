@@ -1,11 +1,38 @@
 # Previous Releases
 
+## Release 1.6
+### Demo
+
+https://github.com/user-attachments/assets/df78cf13-c617-4c57-89d9-d10f806dc1aa
+
+### Release Notes
+- Simple Tween Animations
+  - Added a tweening API to the Scene Service
+  - Game code can now transition entity positions over time
+  - This makes interactions like the Slider Puzzle movement smoother and easier to author
+- Camera Entities and Editor Hierarchy
+  - Added camera entities to the engine/editor flow
+  - Improved the editor hierarchy around scene entities
+  - Added cleaner ECS reset and cleanup when working with scenes
+- Single Sunlight Support
+  - Added a Sunlight component for scenes
+  - Sunlight direction, color, ambient strength and diffuse strength can be configured
+  - Added constant buffer support for sending sunlight data to shaders
+  - Added vertex normals support for simple lighting
+  - Sunlight settings can be edited from the ImGui editor panel
+- Shadow Mapping
+  - Added a dedicated Shadow Map render pass and shader
+  - Added depth-only pipeline support and typeless depth buffer handling
+  - The Forward Pass now samples the shadow map to shade the scene
+  - Added configurable shadow bias and slope bias for tuning shadow artifacts
+  - Improved sunlight shadow projection using local scene bounds for tighter shadows
+
 ## Release 1.5
-## Demo
+### Demo
 
 https://github.com/user-attachments/assets/7ef97b01-faf7-4d22-9a43-3f1a2432351f
 
-## Release Notes
+### Release Notes
 - Brand new Slider Puzzle game as a demo
   - Put all the pieces in order
 - Basic Engine Interface
@@ -19,11 +46,11 @@ https://github.com/user-attachments/assets/7ef97b01-faf7-4d22-9a43-3f1a2432351f
   - You can modify Entity transformation via this system
 
 ## Release 1.4.1
-## Demo
+### Demo
 
 https://github.com/user-attachments/assets/06803da2-a7c1-4463-abc6-220b4cb3ee70
 
-## Release Notes
+### Release Notes
 - Editor Object Selection
   - Now when you click an object (either from viewport or ImGUI panel) it gets highlighted 
 	 - Used the simples ripple-like highlight pass
@@ -34,7 +61,7 @@ https://github.com/user-attachments/assets/06803da2-a7c1-4463-abc6-220b4cb3ee70
   - Changed the previous Gimbal camera with the Free camera
   	- Much more convenient for editing
 
-## Bug Fixes
+### Bug Fixes
 - ImGUI messed up after scene reload
   - When you wanted to load new scene, the whole ImGUI looked completely wrong
   - The problem was that I was deleting all the texture resources, but kept the resource views
@@ -45,7 +72,7 @@ https://github.com/user-attachments/assets/06803da2-a7c1-4463-abc6-220b4cb3ee70
 
 https://github.com/user-attachments/assets/6b1c3178-f43c-400e-9fb6-bfdcc832ce30
 
-## Release Notes
+### Release Notes
 - Simple Texturing
   - Each object is now rendered with a corresponding albedo texture
   - Textures are being loaded from files on hard drive and uploaded to GPU
